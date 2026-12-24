@@ -1,17 +1,17 @@
 # 生成手记
 
-[图像生成这一年](https://yetbye.github.io/generation-notes/) 收录八篇中文短文，从 DINO 的消融实验谈到图像编辑。每篇的引用直接指向论文或作者的项目页。
+[图像生成这一年](https://yetbye.github.io/generation-notes/) 收录八篇中文短文，从 DINO 的消融实验一路谈到改图与读图。每篇的引用直接指向论文或作者的项目页。
 
 | 篇目 | 文稿 |
 | --- | --- |
 | 一 | [我把 DINO 的功劳记错了](docs/01/article.md) |
 | 二 | [重建变差了，我反而会选这个解码器](docs/02/article.md) |
 | 三 | [我同意先画结构，直到要我说清什么叫结构](docs/03/article.md) |
-| 四 | [噪声添回去，怎么也能生成](docs/04/article.md) |
-| 五 | [每一步都算对了，为什么一步走不到](docs/05/article.md) |
-| 六 | [一步生成，我最想要的是换损失以前的那个模型](docs/06/article.md) |
-| 七 | [一步模型把时间藏进了深度里吗](docs/07/article.md) |
-| 八 | [画完一张图，我只想改一个字](docs/08/article.md) |
+| 四 | [这一年，图像生成在争什么](docs/04/article.md) |
+| 五 | [每一步都算对了，我把功课挪到训练时做](docs/05/article.md) |
+| 六 | [一步模型把时间藏进了深度里吗](docs/06/article.md) |
+| 七 | [画完一张图，我只想改一个字](docs/07/article.md) |
+| 八 | [我敲进去的字，模型还得再认一遍](docs/08/article.md) |
 
 第一、三篇使用 AI 插画。第四、五篇用 [figures.py](scripts/figures.py) 生成解析曲线和高斯过程示例。其余研究结果来自文中标明的原论文，文中拟议的训练实验尚未实施。
 

@@ -13,14 +13,14 @@ site = "https://yetbye.github.io/generation-notes/"
 repo = "https://github.com/Yetbye/generation-notes"
 series = "图像生成这一年"
 teasers = [
-    "我曾相信，平均完了还认得出猫，就能解释为什么 DINO 有用。附录里两次重新训练，让我把这句话收了回来。",
+    "平均完了还认得出猫。可把类别平均拿走，改善反而留下八成。",
     "同一批特征交给两个解码器，拿原图重建和从噪声生成，名次恰好反过来。",
     "能从一张糊图里认出什么，和这时还来不来得及改它，得分开测。",
-    "一条路上，所有样本都在动。另一条路上，谁也没动。它们每一刻的分布都一样。",
-    "只把标准差放大一倍。模型学得分毫不差，起点的速度却指向相反的方向。",
-    "Priming 连一张像样的图还画不出来的时候，已经学到了什么？",
+    "分数匹配还是那条公式，变的是大家开始盯着公式管不到的地方：配对、路径、结构。",
+    "只把标准差放大一倍，一步就走不到。Priming 把功课挪到训练时做。",
     "从中间层读出一排由糊到清的图以后，我更想看那张又糊回去的。",
     "同一句话能画出千百张图。两句话只差一个字，能不能画出几乎相同的那一张？",
+    "字是我敲进去的，模型还得把它当图再认一遍。",
 ]
 caps = {
     "cats.png": "同一只猫的三种姿势。AI 插画，用来说明类内差异。",
@@ -91,14 +91,14 @@ for i, file in enumerate(chapters):
         assert text_of(check) == txt and citations == [a["href"] for a in check.select('a[href^="https"]')]
     reports.append(dict(chapter=key, title=title, chars=count, citations=citations))
 
-intro="有几篇论文，我读完正文很喜欢，读完附录，喜欢的地方却换了。"
+intro="从一张图怎样被认出来写起，到怎样生成、修改、再读懂它。"
 top = meta(series, intro, "", '<link rel="stylesheet" href="style.css">')
 save(docs/"index.html", top+f"""<body class="home">
 <nav><a href="index.html">生成手记</a><a href="{repo}">Yetbye ↗</a></nav>
 <main><h1>{series}</h1><p class="intro">{intro}</p>
 <figure><a href="01/index.html"><img src="01/cats.png" width="1922" height="818" alt="蜷睡、回望、跃起。读第一篇"></a></figure>
-<p>最初想写的是一步生成。翻来覆去，先得弄清楚两件事。给模型什么样的表征，它会学得轻松些？把扩散的几十步省掉，那些计算去了哪里？</p>
-<p>从 DINO 的一组消融写起，最后又回到一首可以改字的诗。八篇各自成文，挑一篇感兴趣的读就好。</p>
+<p>先弄清楚两件事：给模型什么样的表征，它会学得轻松些？把扩散的几十步省掉，那些计算去了哪里？中间插进一年的调研，看看大家都在争什么。</p>
+<p>从 DINO 的一组消融写起，最后停在一行可以改的字和一行还得再认的字上。八篇各自成文，挑一篇感兴趣的读就好。</p>
 <ol class="toc">{''.join(toc)}</ol></main>
 <footer><span>Yetbye　·　2026 年 12 月</span><a href="{repo}">文稿与复算代码 ↗</a></footer></body></html>""")
 (docs/".nojekyll").touch()
