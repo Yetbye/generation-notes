@@ -13,7 +13,7 @@ def check(f):
         return data if f.suffix in (".jpg",".png") else data.replace(b"\r\n",b"\n")
     link=base+key.removesuffix("index.html")+"?v="+rev
     for i in range(4):
-        req=subprocess.run(["curl","--max-time","40","-fsSL","-w","%{http_code}",link],capture_output=True)
+        req=subprocess.run(["curl","--max-time","120","--retry","2","-fsSL","-w","%{http_code}",link],capture_output=True)
         if req.returncode==0 and normalize(req.stdout[:-3])==normalize(expected):break
         if i<3:time.sleep(3+i)
     return {"name":key,"status":req.stdout[-3:].decode("ascii","replace"),"matches":req.returncode==0 and normalize(req.stdout[:-3])==normalize(expected),"size":len(expected),"sha256":hashlib.sha256(normalize(expected)).hexdigest()}
