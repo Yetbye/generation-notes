@@ -1,19 +1,19 @@
 # 生成手记
 
-[图像生成这一年](https://yetbye.github.io/generation-notes/) 收录八篇中文短文，从 DINO 的消融实验一路谈到改图与读图。每篇的引用直接指向论文或作者的项目页。
+[图像生成这一年](https://yetbye.github.io/generation-notes/) 收录八篇中文短文。全书是这一年图像生成领域的发展总结，每篇占一个维度，开头点明主题，正文把这一年冒出来的论文串在一起讲。每篇的引用直接指向论文或作者的项目页。
 
-| 篇目 | 文稿 |
-| --- | --- |
-| 一 | [我把 DINO 的功劳记错了](docs/01/article.md) |
-| 二 | [重建变差了，我反而会选这个解码器](docs/02/article.md) |
-| 三 | [我同意先画结构，直到要我说清什么叫结构](docs/03/article.md) |
-| 四 | [这一年，图像生成在争什么](docs/04/article.md) |
-| 五 | [每一步都算对了，我把功课挪到训练时做](docs/05/article.md) |
-| 六 | [一步模型把时间藏进了深度里吗](docs/06/article.md) |
-| 七 | [画完一张图，我只想改一个字](docs/07/article.md) |
-| 八 | [我敲进去的字，模型还得再认一遍](docs/08/article.md) |
+| 篇目 | 维度 | 文稿 |
+| --- | --- | --- |
+| 一 | 表征的作用 | [我把 DINO 的功劳记错了](docs/01/article.md) |
+| 二 | 生成与重建 | [重建变差了，我反而会选这个解码器](docs/02/article.md) |
+| 三 | 表征结构分析 | [我同意先画结构，直到要我说清什么叫结构](docs/03/article.md) |
+| 四 | 一步生成 | [一次前向画一张图](docs/04/article.md) |
+| 五 | 什么是轨迹 | [我说的轨迹，和你说的不是一条](docs/05/article.md) |
+| 六 | 如何理解生成任务 | [为什么能生成，先得能测](docs/06/article.md) |
+| 七 | code to image / video | [画完一张图，我只想改一个字](docs/07/article.md) |
+| 八 | LLM 的图像分析能力 | [我敲进去的字，模型还得再认一遍](docs/08/article.md) |
 
-第一、三篇使用 AI 插画。第四、五篇用 [figures.py](scripts/figures.py) 生成解析曲线和高斯过程示例。其余研究结果来自文中标明的原论文，文中拟议的训练实验尚未实施。
+第一、三篇使用 AI 插画。第四、五篇用 [figures.py](scripts/figures.py) 生成配对曲线与相关系数两张解析图。其余研究结果来自文中标明的原论文，文中拟议的训练实验尚未实施。
 
 ## 阅读与维护
 
@@ -28,4 +28,4 @@ python scripts/check.py "$OUTPUT_DIR"
 python scripts/online.py "$OUTPUT_DIR"
 ```
 
-运行前将 OUTPUT_DIR 指向已创建的结果目录。只改文章无需重绘。重绘后将 paths.png 和 velocity.png 分别复制到 docs/04 和 docs/05，再构建网页。构建脚本同时校对同文版本并打包 generation-notes.zip。
+运行前将 OUTPUT_DIR 指向已创建的结果目录。只改文章无需重绘。重绘后将 velocity.png 复制到 docs/04、paths.png 复制到 docs/05，再构建网页。构建脚本同时校对同文版本并打包 generation-notes.zip。
