@@ -8,10 +8,10 @@
 | 二 | 生成与重建 | [重建变差了，我反而会选这个解码器](docs/02/article.md) |
 | 三 | 表征结构分析 | [我同意先画结构，直到要我说清什么叫结构](docs/03/article.md) |
 | 四 | 一步生成 | [一次前向画一张图](docs/04/article.md) |
-| 五 | 什么是轨迹 | [我说的轨迹，和你说的不是一条](docs/05/article.md) |
+| 五 | 什么是轨迹 | [轨迹这一年，从副产品变成了设计对象](docs/05/article.md) |
 | 六 | 如何理解生成任务 | [为什么能生成，先得能测](docs/06/article.md) |
 | 七 | code to image / video | [画完一张图，我只想改一个字](docs/07/article.md) |
-| 八 | LLM 的图像分析能力 | [我敲进去的字，模型还得再认一遍](docs/08/article.md) |
+| 八 | 大模型的 pixel 生成能力 | [它不吐像素，它一格一格画](docs/08/article.md) |
 
 第一、三篇使用 AI 插画。第四、五篇用 [figures.py](scripts/figures.py) 生成配对曲线与相关系数两张解析图。其余研究结果来自文中标明的原论文，文中拟议的训练实验尚未实施。
 
